@@ -1,0 +1,6 @@
+test.py
+venv
+.env
+data
+__pycache__
+.DS_Store
